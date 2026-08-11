@@ -1,0 +1,13 @@
+# Python 3.10+
+torch>=2.0
+torchvision
+numpy
+pandas
+scikit-image
+pytorch-msssim
+matplotlib
+tqdm
+requests            # only needed if you enable Telegram notifications
+
+# SAM / MedSAM encoder (provides `segment_anything`)
+# pip install git+https://github.com/facebookresearch/segment-anything.git
